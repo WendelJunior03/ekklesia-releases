@@ -11,14 +11,11 @@
       <stop offset=".5" stop-color="#000" stop-opacity="0"/>
       <stop offset="1" stop-color="#000" stop-opacity=".06"/>
     </linearGradient>
-    <radialGradient id="halo" cx="512" cy="512" r="259.56" gradientUnits="userSpaceOnUse">
-      <stop offset="0.651" stop-color="#fff8eb" stop-opacity="0.550"/>
-      <stop offset="0.686" stop-color="#fff8eb" stop-opacity="0.436"/>
-      <stop offset="0.738" stop-color="#fff8eb" stop-opacity="0.292"/>
-      <stop offset="0.808" stop-color="#fff8eb" stop-opacity="0.148"/>
-      <stop offset="0.895" stop-color="#fff8eb" stop-opacity="0.039"/>
-      <stop offset="1.000" stop-color="#fff8eb" stop-opacity="0.000"/>
-    </radialGradient>
+    <linearGradient id="beam" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#fff6e8" stop-opacity=".9"/>
+      <stop offset="1" stop-color="#fff6e8" stop-opacity=".12"/>
+    </linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.2"/></filter>
     <linearGradient id="disc" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0" stop-color="#0d0b1f"/>
       <stop offset="1" stop-color="#06050d"/>
@@ -147,7 +144,13 @@
     <path d="M512 512L425.9 -307.5L474.6 -311.2Z" fill="#ff718f"/>
     <path d="M512 512L468.9 -310.9L517.8 -312.0Z" fill="#ff738c"/>
     <rect x="100" y="100" width="824" height="824" fill="url(#light)"/>
-    <circle cx="512" cy="512" r="259.56" fill="url(#halo)"/>
   </g>
-  <circle cx="512" cy="512" r="168.92" fill="url(#disc)"/>
+  <g transform="translate(100 100) scale(8.24)">
+    <polygon points="24,52 76,52 54.5,80 45.5,80" fill="url(#beam)" opacity=".55"/>
+    <rect x="20" y="16" width="60" height="37" rx="5" fill="url(#disc)"/>
+    <g filter="url(#glow)" opacity=".85"><rect x="47.3" y="21" width="5.4" height="27" rx="1.2" fill="#ffd9a8"/><rect x="38" y="28.5" width="24" height="5.4" rx="1.2" fill="#ffd9a8"/></g>
+    <rect x="47.3" y="21" width="5.4" height="27" rx="1.2" fill="#fff6e8"/>
+    <rect x="38" y="28.5" width="24" height="5.4" rx="1.2" fill="#fff6e8"/>
+    <circle cx="50" cy="83" r="6.5" fill="#0d0b1f" stroke="#fff6e8" stroke-width="2.4"/>
+  </g>
 </svg>
