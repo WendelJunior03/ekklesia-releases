@@ -1,0 +1,153 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <!-- Ícone do Ekklesia. Gerado por scripts/icons.ts — edite o script, não este arquivo. -->
+  <defs>
+    <clipPath id="body"><rect x="100" y="100" width="824" height="824" rx="185.4"/></clipPath>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="12" stdDeviation="14" flood-color="#000" flood-opacity=".32"/>
+    </filter>
+    <linearGradient id="light" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity=".12"/>
+      <stop offset=".5" stop-color="#fff" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000" stop-opacity=".06"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="512" cy="512" r="259.56" gradientUnits="userSpaceOnUse">
+      <stop offset="0.651" stop-color="#fff8eb" stop-opacity="0.550"/>
+      <stop offset="0.686" stop-color="#fff8eb" stop-opacity="0.436"/>
+      <stop offset="0.738" stop-color="#fff8eb" stop-opacity="0.292"/>
+      <stop offset="0.808" stop-color="#fff8eb" stop-opacity="0.148"/>
+      <stop offset="0.895" stop-color="#fff8eb" stop-opacity="0.039"/>
+      <stop offset="1.000" stop-color="#fff8eb" stop-opacity="0.000"/>
+    </radialGradient>
+    <linearGradient id="disc" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0d0b1f"/>
+      <stop offset="1" stop-color="#06050d"/>
+    </linearGradient>
+  </defs>
+  <rect x="100" y="100" width="824" height="824" rx="185.4" fill="#8b6cff" filter="url(#shadow)"/>
+  <g clip-path="url(#body)">
+    <path d="M512 512L512.0 -312.0L560.9 -310.5Z" fill="#ff768a"/>
+    <path d="M512 512L555.1 -310.9L603.9 -306.9Z" fill="#ff7888"/>
+    <path d="M512 512L598.1 -307.5L646.6 -300.9Z" fill="#ff7a86"/>
+    <path d="M512 512L640.9 -301.9L688.9 -292.8Z" fill="#ff7c83"/>
+    <path d="M512 512L683.3 -294.0L730.8 -282.4Z" fill="#ff7e81"/>
+    <path d="M512 512L725.3 -283.9L772.1 -269.9Z" fill="#ff807f"/>
+    <path d="M512 512L766.6 -271.7L812.7 -255.2Z" fill="#ff827c"/>
+    <path d="M512 512L807.3 -257.3L852.4 -238.4Z" fill="#ff857a"/>
+    <path d="M512 512L847.2 -240.8L891.2 -219.6Z" fill="#ff8778"/>
+    <path d="M512 512L886.1 -222.2L929.0 -198.7Z" fill="#ff8976"/>
+    <path d="M512 512L924.0 -201.6L965.6 -175.9Z" fill="#ff8b73"/>
+    <path d="M512 512L960.8 -179.1L1001.0 -151.2Z" fill="#ff8d71"/>
+    <path d="M512 512L996.3 -154.6L1035.0 -124.7Z" fill="#ff8f6f"/>
+    <path d="M512 512L1030.6 -128.4L1067.6 -96.5Z" fill="#ff926d"/>
+    <path d="M512 512L1063.4 -100.4L1098.7 -66.6Z" fill="#ff946a"/>
+    <path d="M512 512L1094.7 -70.7L1128.2 -35.1Z" fill="#ff9668"/>
+    <path d="M512 512L1124.4 -39.4L1156.0 -2.1Z" fill="#ff9866"/>
+    <path d="M512 512L1152.4 -6.6L1182.0 32.3Z" fill="#ff9a63"/>
+    <path d="M512 512L1178.6 27.7L1206.2 68.1Z" fill="#ff9c61"/>
+    <path d="M512 512L1203.1 63.2L1228.5 105.0Z" fill="#ff9e5f"/>
+    <path d="M512 512L1225.6 100.0L1248.8 143.0Z" fill="#ffa15d"/>
+    <path d="M512 512L1246.2 137.9L1267.1 182.1Z" fill="#ffa35a"/>
+    <path d="M512 512L1264.8 176.8L1283.3 222.1Z" fill="#ffa558"/>
+    <path d="M512 512L1281.3 216.7L1297.4 262.8Z" fill="#ffa756"/>
+    <path d="M512 512L1295.7 257.4L1309.4 304.3Z" fill="#ffa954"/>
+    <path d="M512 512L1307.9 298.7L1319.2 346.3Z" fill="#ffab51"/>
+    <path d="M512 512L1318.0 340.7L1326.7 388.8Z" fill="#ffad4f"/>
+    <path d="M512 512L1325.9 383.1L1332.1 431.6Z" fill="#ffb04d"/>
+    <path d="M512 512L1331.5 425.9L1335.2 474.6Z" fill="#ffb24a"/>
+    <path d="M512 512L1334.9 468.9L1336.0 517.8Z" fill="#ffb448"/>
+    <path d="M512 512L1336.0 512.0L1334.5 560.9Z" fill="#feb449"/>
+    <path d="M512 512L1334.9 555.1L1330.9 603.9Z" fill="#fbb24e"/>
+    <path d="M512 512L1331.5 598.1L1324.9 646.6Z" fill="#f8b053"/>
+    <path d="M512 512L1325.9 640.9L1316.8 688.9Z" fill="#f5af57"/>
+    <path d="M512 512L1318.0 683.3L1306.4 730.8Z" fill="#f2ad5c"/>
+    <path d="M512 512L1307.9 725.3L1293.9 772.1Z" fill="#efab60"/>
+    <path d="M512 512L1295.7 766.6L1279.2 812.7Z" fill="#eca965"/>
+    <path d="M512 512L1281.3 807.3L1262.4 852.4Z" fill="#e9a76a"/>
+    <path d="M512 512L1264.8 847.2L1243.6 891.2Z" fill="#e6a56e"/>
+    <path d="M512 512L1246.2 886.1L1222.7 929.0Z" fill="#e3a473"/>
+    <path d="M512 512L1225.6 924.0L1199.9 965.6Z" fill="#e1a277"/>
+    <path d="M512 512L1203.1 960.8L1175.2 1001.0Z" fill="#dea07c"/>
+    <path d="M512 512L1178.6 996.3L1148.7 1035.0Z" fill="#db9e81"/>
+    <path d="M512 512L1152.4 1030.6L1120.5 1067.6Z" fill="#d89c85"/>
+    <path d="M512 512L1124.4 1063.4L1090.6 1098.7Z" fill="#d59b8a"/>
+    <path d="M512 512L1094.7 1094.7L1059.1 1128.2Z" fill="#d2998e"/>
+    <path d="M512 512L1063.4 1124.4L1026.1 1156.0Z" fill="#cf9793"/>
+    <path d="M512 512L1030.6 1152.4L991.7 1182.0Z" fill="#cc9598"/>
+    <path d="M512 512L996.3 1178.6L955.9 1206.2Z" fill="#c9939c"/>
+    <path d="M512 512L960.8 1203.1L919.0 1228.5Z" fill="#c691a1"/>
+    <path d="M512 512L924.0 1225.6L881.0 1248.8Z" fill="#c490a5"/>
+    <path d="M512 512L886.1 1246.2L841.9 1267.1Z" fill="#c18eaa"/>
+    <path d="M512 512L847.2 1264.8L801.9 1283.3Z" fill="#be8caf"/>
+    <path d="M512 512L807.3 1281.3L761.2 1297.4Z" fill="#bb8ab3"/>
+    <path d="M512 512L766.6 1295.7L719.7 1309.4Z" fill="#b888b8"/>
+    <path d="M512 512L725.3 1307.9L677.7 1319.2Z" fill="#b586bc"/>
+    <path d="M512 512L683.3 1318.0L635.2 1326.7Z" fill="#b285c1"/>
+    <path d="M512 512L640.9 1325.9L592.4 1332.1Z" fill="#af83c6"/>
+    <path d="M512 512L598.1 1331.5L549.4 1335.2Z" fill="#ac81ca"/>
+    <path d="M512 512L555.1 1334.9L506.2 1336.0Z" fill="#a97fcf"/>
+    <path d="M512 512L512.0 1336.0L463.1 1334.5Z" fill="#a77dd3"/>
+    <path d="M512 512L468.9 1334.9L420.1 1330.9Z" fill="#a47cd8"/>
+    <path d="M512 512L425.9 1331.5L377.4 1324.9Z" fill="#a17adc"/>
+    <path d="M512 512L383.1 1325.9L335.1 1316.8Z" fill="#9e78e1"/>
+    <path d="M512 512L340.7 1318.0L293.2 1306.4Z" fill="#9b76e6"/>
+    <path d="M512 512L298.7 1307.9L251.9 1293.9Z" fill="#9874ea"/>
+    <path d="M512 512L257.4 1295.7L211.3 1279.2Z" fill="#9572ef"/>
+    <path d="M512 512L216.7 1281.3L171.6 1262.4Z" fill="#9271f3"/>
+    <path d="M512 512L176.8 1264.8L132.8 1243.6Z" fill="#8f6ff8"/>
+    <path d="M512 512L137.9 1246.2L95.0 1222.7Z" fill="#8c6dfd"/>
+    <path d="M512 512L100.0 1225.6L58.4 1199.9Z" fill="#8c6cfe"/>
+    <path d="M512 512L63.2 1203.1L23.0 1175.2Z" fill="#8f6cfc"/>
+    <path d="M512 512L27.7 1178.6L-11.0 1148.7Z" fill="#926bf9"/>
+    <path d="M512 512L-6.6 1152.4L-43.6 1120.5Z" fill="#956bf7"/>
+    <path d="M512 512L-39.4 1124.4L-74.7 1090.6Z" fill="#986bf5"/>
+    <path d="M512 512L-70.7 1094.7L-104.2 1059.1Z" fill="#9b6af2"/>
+    <path d="M512 512L-100.4 1063.4L-132.0 1026.1Z" fill="#9e6af0"/>
+    <path d="M512 512L-128.4 1030.6L-158.0 991.7Z" fill="#a16aee"/>
+    <path d="M512 512L-154.6 996.3L-182.2 955.9Z" fill="#a469eb"/>
+    <path d="M512 512L-179.1 960.8L-204.5 919.0Z" fill="#a769e9"/>
+    <path d="M512 512L-201.6 924.0L-224.8 881.0Z" fill="#a969e7"/>
+    <path d="M512 512L-222.2 886.1L-243.1 841.9Z" fill="#ac68e4"/>
+    <path d="M512 512L-240.8 847.2L-259.3 801.9Z" fill="#af68e2"/>
+    <path d="M512 512L-257.3 807.3L-273.4 761.2Z" fill="#b268e0"/>
+    <path d="M512 512L-271.7 766.6L-285.4 719.7Z" fill="#b567dd"/>
+    <path d="M512 512L-283.9 725.3L-295.2 677.7Z" fill="#b867db"/>
+    <path d="M512 512L-294.0 683.3L-302.7 635.2Z" fill="#bb67d9"/>
+    <path d="M512 512L-301.9 640.9L-308.1 592.4Z" fill="#be66d6"/>
+    <path d="M512 512L-307.5 598.1L-311.2 549.4Z" fill="#c166d4"/>
+    <path d="M512 512L-310.9 555.1L-312.0 506.2Z" fill="#c466d2"/>
+    <path d="M512 512L-312.0 512.0L-310.5 463.1Z" fill="#c665cf"/>
+    <path d="M512 512L-310.9 468.9L-306.9 420.1Z" fill="#c965cd"/>
+    <path d="M512 512L-307.5 425.9L-300.9 377.4Z" fill="#cc65cb"/>
+    <path d="M512 512L-301.9 383.1L-292.8 335.1Z" fill="#cf64c8"/>
+    <path d="M512 512L-294.0 340.7L-282.4 293.2Z" fill="#d264c6"/>
+    <path d="M512 512L-283.9 298.7L-269.9 251.9Z" fill="#d564c4"/>
+    <path d="M512 512L-271.7 257.4L-255.2 211.3Z" fill="#d863c1"/>
+    <path d="M512 512L-257.3 216.7L-238.4 171.6Z" fill="#db63bf"/>
+    <path d="M512 512L-240.8 176.8L-219.6 132.8Z" fill="#de63bd"/>
+    <path d="M512 512L-222.2 137.9L-198.7 95.0Z" fill="#e162ba"/>
+    <path d="M512 512L-201.6 100.0L-175.9 58.4Z" fill="#e362b8"/>
+    <path d="M512 512L-179.1 63.2L-151.2 23.0Z" fill="#e662b6"/>
+    <path d="M512 512L-154.6 27.7L-124.7 -11.0Z" fill="#e961b3"/>
+    <path d="M512 512L-128.4 -6.6L-96.5 -43.6Z" fill="#ec61b1"/>
+    <path d="M512 512L-100.4 -39.4L-66.6 -74.7Z" fill="#ef61af"/>
+    <path d="M512 512L-70.7 -70.7L-35.1 -104.2Z" fill="#f260ac"/>
+    <path d="M512 512L-39.4 -100.4L-2.1 -132.0Z" fill="#f560aa"/>
+    <path d="M512 512L-6.6 -128.4L32.3 -158.0Z" fill="#f860a8"/>
+    <path d="M512 512L27.7 -154.6L68.1 -182.2Z" fill="#fb5fa5"/>
+    <path d="M512 512L63.2 -179.1L105.0 -204.5Z" fill="#fe5fa3"/>
+    <path d="M512 512L100.0 -201.6L143.0 -224.8Z" fill="#ff60a1"/>
+    <path d="M512 512L137.9 -222.2L182.1 -243.1Z" fill="#ff629f"/>
+    <path d="M512 512L176.8 -240.8L222.1 -259.3Z" fill="#ff649c"/>
+    <path d="M512 512L216.7 -257.3L262.8 -273.4Z" fill="#ff679a"/>
+    <path d="M512 512L257.4 -271.7L304.3 -285.4Z" fill="#ff6998"/>
+    <path d="M512 512L298.7 -283.9L346.3 -295.2Z" fill="#ff6b95"/>
+    <path d="M512 512L340.7 -294.0L388.8 -302.7Z" fill="#ff6d93"/>
+    <path d="M512 512L383.1 -301.9L431.6 -308.1Z" fill="#ff6f91"/>
+    <path d="M512 512L425.9 -307.5L474.6 -311.2Z" fill="#ff718f"/>
+    <path d="M512 512L468.9 -310.9L517.8 -312.0Z" fill="#ff738c"/>
+    <rect x="100" y="100" width="824" height="824" fill="url(#light)"/>
+    <circle cx="512" cy="512" r="259.56" fill="url(#halo)"/>
+  </g>
+  <circle cx="512" cy="512" r="168.92" fill="url(#disc)"/>
+</svg>
