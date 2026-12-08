@@ -6,6 +6,22 @@ Gratuito para igrejas. Roda 100% no computador (macOS e Windows): sem servidor, 
 
 Este repositório guarda só os **instaladores** e as **atualizações** do app.
 
+**Página de download (detecta o seu computador e tem uma demonstração interativa):** https://wendeljunior03.github.io/ekklesia-releases/
+
+![Tela do operador do Ekklesia](docs/images/operador-escuro.jpg)
+
+| Busca rápida (⌘K / Ctrl+K) | Tema claro |
+|---|---|
+| ![Busca rápida](docs/images/busca.jpg) | ![Tema claro](docs/images/operador-claro.jpg) |
+
+| PIX da oferta no telão | Contagem do culto |
+|---|---|
+| ![PIX no telão](docs/images/telao-pix.jpg) | ![Contagem do culto](docs/images/telao-contagem.jpg) |
+
+| Bíblia no telão | Tela do palco |
+|---|---|
+| ![Versículo no telão](docs/images/telao-versiculo.jpg) | ![Tela do palco](docs/images/palco.jpg) |
+
 ## Baixar
 
 Abra a [versão mais recente](https://github.com/WendelJunior03/ekklesia-releases/releases/latest) e baixe o arquivo do seu computador:
